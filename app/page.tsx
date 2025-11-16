@@ -39,7 +39,7 @@ export default function HomePage() {
               <div className="flex h-8 w-8 items-center justify-center rounded-md bg-primary/10">
                 <Shield className="h-5 w-5 text-primary" />
               </div>
-              <span className="text-lg font-semibold tracking-tight">CyberGuard</span>
+              <span className="text-lg font-semibold tracking-tight">CyberAware</span>
             </div>
             <nav className="hidden md:flex items-center gap-4 text-sm text-muted-foreground">
               <Link href="#features" className="hover:text-primary">Features</Link>
@@ -277,7 +277,7 @@ export default function HomePage() {
       <footer className="border-t border-border py-8">
         <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
           <div className="mb-3 flex flex-col items-center gap-2 md:flex-row md:justify-between">
-            <div className="text-sm">© 2025 CyberGuard</div>
+            <div className="text-sm">© 2025 CyberAware</div>
             <div className="text-sm text-muted-foreground">Cybersecurity Awareness Training Platform</div>
           </div>
           <div className="mt-4 flex justify-center gap-4 text-xs text-muted-foreground">

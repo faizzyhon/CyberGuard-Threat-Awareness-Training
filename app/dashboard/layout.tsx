@@ -92,7 +92,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         <SidebarHeader>
           <div className="flex items-center gap-2 px-2 py-2">
             <Shield className="h-6 w-6 text-primary" />
-            <span className="text-lg font-bold">CyberGuard</span>
+            <span className="text-lg font-bold">CyberAware</span>
           </div>
         </SidebarHeader>
 
